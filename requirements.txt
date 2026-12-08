@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+pydantic[email]
+sqlalchemy
+pypdf
+fastembed
+qdrant-client
+redis
+groq
